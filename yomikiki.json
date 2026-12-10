@@ -1,0 +1,14 @@
+{
+    "name":  "Yomikiki",
+    "platforms":  {
+                      "windows":  {
+                                      "version":  "2.0.0",
+                                      "build":  26,
+                                      "url":  "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.0.0/Yomikiki-Setup-2.0.0.exe",
+                                      "sha256":  "da8b0798f8c72e83f40c41eca8d1149baface839525031d2dfc4130fc7b15cea",
+                                      "size":  19057556,
+                                      "date":  "2026-12-10",
+                                      "notes":  "Yomikiki 2.0.0"
+                                  }
+                  }
+}
