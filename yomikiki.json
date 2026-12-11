@@ -2,13 +2,13 @@
     "name":  "Yomikiki",
     "platforms":  {
                       "windows":  {
-                                      "version":  "2.1.0",
-                                      "build":  27,
-                                      "url":  "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.1.0/Yomikiki-Setup-2.1.0.exe",
-                                      "sha256":  "3c496043404eb83052ba02afdc40a25b22368e915eee3324aa12f38d0b85a5ed",
-                                      "size":  31016487,
-                                      "date":  "2026-12-10",
-                                      "notes":  "German UI, page translation, new sources"
+                                      "version":  "2.2.0",
+                                      "build":  28,
+                                      "url":  "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.2.0/Yomikiki-Setup-2.2.0.exe",
+                                      "sha256":  "fd6999dbc4b72f00bbb769b93720a56c3d79442b3625e529ec3cccd471cb6965",
+                                      "size":  31377103,
+                                      "date":  "2026-12-11",
+                                      "notes":  "Watch tab with video sources, subtitles and an offline Japanese dictionary, AniList/MyAnimeList/MangaUpdates tracking, new sources (MANGA Plus, Webtoon, pixiv, Komga, Kavita, OPDS, DLsite Play and more), reader brightness and colour filters, move a series to another source, duplicate finder, auto sync through iCloud Drive/OneDrive, sleep timer \u0027end of work\u0027, first-start guide, Japanese UI."
                                   }
                   }
 }
