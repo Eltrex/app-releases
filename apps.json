@@ -12,15 +12,24 @@
   ],
   "apps": [
     {
-      "name": "ASMR App",
+      "name": "Yomikiki",
       "bundleIdentifier": "de.eltrex.ASMRApp",
       "developerName": "Eltrex",
-      "subtitle": "Browse & download ASMR works",
-      "localizedDescription": "A modern iOS app for browsing and managing ASMR works.\n\nFeatures:\n• Browse latest ASMR releases\n• Tag-based and keyword search\n• CV autocomplete\n• HLS stream downloads\n• On-device translation\n• Cloudflare bypass",
-      "iconURL": "https://raw.githubusercontent.com/Eltrex/app-releases/main/icons/asmr-icon.png",
-      "tintColor": "6366F1",
+      "subtitle": "Read manga and comics, listen to ASMR",
+      "localizedDescription": "Read and listen, in one app.\n\n• Manga and comics from MangaDex (adult sources when turned on)\n• Japanese ASMR: stream or download, resume, speed, sleep timer, A-B loop\n• Library, updates, history, playlists, followed voice actors and tags\n• Listening stats\n• Face ID app lock\n• Free on-device translation\n\nReplaces the ASMR App: your downloads, favourites, progress, playlists and follows move over by themselves.",
+      "iconURL": "https://raw.githubusercontent.com/Eltrex/app-releases/main/icons/yomikiki-icon.png",
+      "tintColor": "5B5BD6",
       "screenshotURLs": [],
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "28",
+          "date": "2026-12-11",
+          "localizedDescription": "Watch tab with video sources, subtitles and an offline Japanese dictionary, AniList/MyAnimeList/MangaUpdates tracking, new sources (MANGA Plus, Webtoon, pixiv, Komga, Kavita, OPDS, DLsite Play and more), reader brightness and colour filters, move a series to another source, duplicate finder, auto sync through iCloud Drive/OneDrive, sleep timer 'end of work', first-start guide, Japanese UI.",
+          "downloadURL": "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.2.0/Yomikiki.ipa",
+          "size": 16394379,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.27.1",
           "date": "2026-10-18",
@@ -266,11 +275,24 @@
         "entitlements": [
           "get-task-allow"
         ],
-        "privacy": {}
+        "privacy": {
+          "NSFaceIDUsageDescription": "Face ID unlocks Yomikiki when the app lock is on.",
+          "NSLocalNetworkUsageDescription": "Yomikiki connects to your own comic server (Komga, Kavita, OPDS) and to the sync folder on your network."
+        }
       }
     }
   ],
   "news": [
+    {
+      "identifier": "yomikiki-2.2.0",
+      "date": "2026-12-11",
+      "title": "Yomikiki 2.2.0",
+      "caption": "Watch tab with video sources, subtitles and an offline Japanese dictionary, AniList/MyAnimeList/MangaUpdates tracking, n",
+      "tintColor": "5B5BD6",
+      "imageURL": "https://raw.githubusercontent.com/Eltrex/app-releases/main/icons/yomikiki-icon.png",
+      "appID": "de.eltrex.ASMRApp",
+      "notify": true
+    },
     {
       "identifier": "release-1.27.1",
       "date": "2026-10-18",

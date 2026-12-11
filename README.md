@@ -15,11 +15,12 @@ Or tap this link on your iPhone:
 
 ## Apps
 
-### ASMR App
+### Yomikiki (formerly ASMR App)
 Browse, download, and manage ASMR works.
 
 | Version | Date | Download |
 |---------|------|----------|
+| 2.2.0 | 2026-12-11 | [IPA](https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.2.0/Yomikiki.ipa) |
 | 1.27.1 | 2026-10-18 | [IPA](https://github.com/Eltrex/app-releases/releases/download/asmr-v1.27.1/ASMRApp.ipa) |
 | 1.27.0 | 2026-10-18 | [IPA](https://github.com/Eltrex/app-releases/releases/download/asmr-v1.27.0/ASMRApp.ipa) |
 | 1.26.0 | 2026-10-18 | [IPA](https://github.com/Eltrex/app-releases/releases/download/asmr-v1.26.0/ASMRApp.ipa) |
