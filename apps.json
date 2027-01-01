@@ -22,6 +22,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.3.1",
+          "buildVersion": "30",
+          "date": "2027-01-01",
+          "localizedDescription": "Yomikiki 2.3.1\n\nNew\n- Search across sources by category (Comics, Audio, Anime, Art, Cosplay, Photos …) and by tags: pick a tag once (in English, German or Japanese) and every site gets it in its own words. Each site shows what it searched, sites with results come first.",
+          "downloadURL": "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.3.1/Yomikiki.ipa",
+          "size": 16687981,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.3.0",
           "buildVersion": "29",
           "date": "2027-01-01",
@@ -292,6 +301,16 @@
     }
   ],
   "news": [
+    {
+      "identifier": "yomikiki-2.3.1",
+      "date": "2027-01-01",
+      "title": "Yomikiki 2.3.1",
+      "caption": "Yomikiki 2.3.1",
+      "tintColor": "5B5BD6",
+      "imageURL": "https://raw.githubusercontent.com/Eltrex/app-releases/main/icons/yomikiki-icon.png",
+      "appID": "de.eltrex.ASMRApp",
+      "notify": true
+    },
     {
       "identifier": "yomikiki-2.3.0",
       "date": "2027-01-01",
