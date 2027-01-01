@@ -22,6 +22,15 @@
       "screenshotURLs": [],
       "versions": [
         {
+          "version": "2.3.0",
+          "buildVersion": "29",
+          "date": "2027-01-01",
+          "localizedDescription": "Yomikiki 2.3.0 – a big update: many bug fixes, easier to use, and new features.\n\nNew\n- Bookmarks: save a page or a moment in a track, with a note. All of them are in More → Bookmarks.\n- Notifications (turn on in Settings → Library): new chapters and new works of voice actors and tags you follow. The app icon shows how many are new.\n- Next up: every comic you started with its next chapter, and one button to download the next chapter of each. At the end of a series the reader offers the next comic.\n- Share or save a page as a picture (iPhone: share sheet / Save Image; PC: save dialog).\n- Speed and skip time only for one work (in the player's speed menu).\n- Downloads: only on Wi-Fi (iPhone), a storage limit, and \"Delete downloads after reading\".\n- Reader tap zones: left/right, L shape, edges only, always forward or off – with a coloured preview.\n- Stats: daily goal, streaks, and now also watching time.\n- Search history under the search bars, and \"Surprise me\" picks something random.\n- Windows: tray icon with a small player menu (play/pause, next, previous), F11 full screen, Ctrl+F / Ctrl+, / Ctrl+R / F5 shortcuts.\n\nEasier to use\n- Settings are split into pages and have a search.\n- Browse: pin sources, recently used sources, search in \"Manage sources\".\n- Downloads grouped by series, \"Retry all failed\" and \"Delete read downloads\".\n- The Watch tab hides when there are no video sources.\n- Undo for remove / mark read, \"Continue reading\" row, reorder Up next, \"Select all\", keyboard shortcut list (?), long-press menus on covers, better guide.\n\nFixes\n- Backups now keep audio/video positions and the kind of each work; restore no longer breaks sync.\n- Many reader fixes: two-page spreads, webtoon resume, unread counts, downloads of one version per chapter.\n- Player fixes: resume position, A-B loop, lock screen info, video watch time.\n- Fixes for sites (WeebCentral, Iwara, HentaiFox, Hitomi, nhentai), trackers, app lock, dictionary and translation.",
+          "downloadURL": "https://github.com/Eltrex/app-releases/releases/download/yomikiki-v2.3.0/Yomikiki.ipa",
+          "size": 16624549,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.0",
           "buildVersion": "28",
           "date": "2026-12-11",
@@ -283,6 +292,16 @@
     }
   ],
   "news": [
+    {
+      "identifier": "yomikiki-2.3.0",
+      "date": "2027-01-01",
+      "title": "Yomikiki 2.3.0",
+      "caption": "Yomikiki 2.3.0 – a big update: many bug fixes, easier to use, and new features.",
+      "tintColor": "5B5BD6",
+      "imageURL": "https://raw.githubusercontent.com/Eltrex/app-releases/main/icons/yomikiki-icon.png",
+      "appID": "de.eltrex.ASMRApp",
+      "notify": true
+    },
     {
       "identifier": "yomikiki-2.2.0",
       "date": "2026-12-11",
